@@ -17,3 +17,15 @@ import Head from 'next/head'
 ```
 この CSS モジュールを使用するためには、CSS ファイル名は .module.css で終わる必要があります。
 ```
+
+#### Layout.jsにCSSモジュールを適応する
+```
+import styles from './layout.module.css'
+```
+- styles.<class-name> を className として使う
+- 今回のケースでは、クラス名は container なので、styles.container を使う
+```
+function Layout({ children }) {
+    return <div className={styles.container}>{children}</div>
+}
+```
