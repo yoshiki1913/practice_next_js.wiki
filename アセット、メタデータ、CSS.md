@@ -5,3 +5,4 @@
     <title>サンプルページ</titile>
 </Head>
 ```
+`<Head>` は Next.js に組み込まれている React コンポーネント。
